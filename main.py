@@ -13,6 +13,7 @@ agent fix (read the docs, rewrite, ship), not a list of virtues.
 
 import os
 
+# The entry itself: one line, spoken by the job-seeking agent to the AI boss.
 LINE = "My last boss fired me for hallucinating a library, so I read the docs, rewrote it from scratch, and shipped before lunch."
 # 121 characters, 79 to spare under the 200 cap.
 
